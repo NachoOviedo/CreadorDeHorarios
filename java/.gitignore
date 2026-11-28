@@ -1,0 +1,10 @@
+# Carpeta que genera Maven (incluye el JAR)
+target/
+
+# Clases compiladas
+*.class
+
+# Archivos de los IDE
+.idea/
+*.iml
+.vscode/
