@@ -1,5 +1,3 @@
-package cemestre;
-
 // Clase principal del programa. El MANIFEST.MF apunta a esta clase.
 public class Main {
 

@@ -20,6 +20,9 @@
         <!-- El JAR queda como target/cemestre.jar -->
         <finalName>cemestre</finalName>
 
+        <!-- El código fuente está en la carpeta src/ -->
+        <sourceDirectory>src</sourceDirectory>
+
         <plugins>
             <!-- Arma el JAR usando nuestro MANIFEST.MF -->
             <plugin>
@@ -28,7 +31,7 @@
                 <version>3.3.0</version>
                 <configuration>
                     <archive>
-                        <manifestFile>src/main/resources/META-INF/MANIFEST.MF</manifestFile>
+                        <manifestFile>MANIFEST.MF</manifestFile>
                     </archive>
                 </configuration>
             </plugin>
