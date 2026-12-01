@@ -1,6 +1,11 @@
+import adaptador.CargadorDatos;
 import controlador.ControladorPrincipal;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.time.LocalTime;
 import java.util.List;
+import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 import modelo.Bloque;
 import modelo.Combinacion;
@@ -14,11 +19,41 @@ import vista.VentanaPrincipal;
 public class Main {
 
     public static void main(String[] args) {
+        String rutaProlog = obtenerArgumento(args, "--prolog", "resultado.json");
+        String rutaCatalogo = obtenerArgumento(args, "--catalogo", "catalogoExp.json");
+
         SwingUtilities.invokeLater(() -> {
+            List<Combinacion> combinaciones;
+            if (Files.exists(Path.of(rutaProlog))) {
+                try {
+                    combinaciones = new CargadorDatos().cargarDesdeArchivos(rutaProlog, rutaCatalogo);
+                } catch (IOException ex) {
+                    JOptionPane.showMessageDialog(
+                            null,
+                            "No se pudo leer " + rutaProlog + ": " + ex.getMessage()
+                                    + "\nSe cargarán datos de ejemplo.",
+                            "Advertencia de integración",
+                            JOptionPane.WARNING_MESSAGE
+                    );
+                    combinaciones = datosEjemplo();
+                }
+            } else {
+                combinaciones = datosEjemplo();
+            }
+
             VentanaPrincipal ventana = new VentanaPrincipal("CEmestre - Constructor de Horarios (Etapa 4)");
-            new ControladorPrincipal(datosEjemplo(), ventana);
+            new ControladorPrincipal(combinaciones, ventana);
             ventana.setVisible(true);
         });
+    }
+
+    private static String obtenerArgumento(String[] args, String clave, String defecto) {
+        for (int i = 0; i < args.length - 1; i++) {
+            if (args[i].equals(clave)) {
+                return args[i + 1];
+            }
+        }
+        return defecto;
     }
 
     private static List<Combinacion> datosEjemplo() {
@@ -34,12 +69,9 @@ public class Main {
                 new Bloque(Dia.JUEVES, LocalTime.of(13, 0), LocalTime.of(14, 50))
         ));
 
-        Combinacion valida = new CombinacionValida(List.of(g1, g2));
-        Combinacion rechazada = new CombinacionRechazada(
-                List.of(g1),
-                "Excede el límite de créditos por área según política académica"
+        return List.of(
+                new CombinacionValida(List.of(g1, g2)),
+                new CombinacionRechazada(List.of(g1), "Excede el límite de créditos por área según política académica")
         );
-
-        return List.of(valida, rechazada);
     }
 }

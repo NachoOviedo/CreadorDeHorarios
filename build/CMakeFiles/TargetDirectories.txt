@@ -1,3 +1,4 @@
 C:/Users/esteb/OneDrive/Escritorio/CreadorDeHorarios/build/CMakeFiles/CreadorDeHorarios.dir
+C:/Users/esteb/OneDrive/Escritorio/CreadorDeHorarios/build/CMakeFiles/pruebaArea.dir
 C:/Users/esteb/OneDrive/Escritorio/CreadorDeHorarios/build/CMakeFiles/ALL_BUILD.dir
 C:/Users/esteb/OneDrive/Escritorio/CreadorDeHorarios/build/CMakeFiles/ZERO_CHECK.dir

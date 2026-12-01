@@ -19,9 +19,15 @@
     <ClCompile Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\procesador.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\area.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\procesador.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\area.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
