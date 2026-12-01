@@ -5,6 +5,7 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxp
 	ProjectSection(ProjectDependencies) = postProject
 		{1D851046-C02E-3499-B902-646C1F4D5059} = {1D851046-C02E-3499-B902-646C1F4D5059}
 		{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D} = {138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189} = {2AFC7EB4-AF02-3160-80CE-D1C85B08F189}
 	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CreadorDeHorarios", "CreadorDeHorarios.vcxproj", "{1D851046-C02E-3499-B902-646C1F4D5059}"
@@ -14,6 +15,11 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CreadorDeHorarios", "Creado
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}"
 	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "pruebaArea", "pruebaArea.vcxproj", "{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}"
+	ProjectSection(ProjectDependencies) = postProject
+		{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D} = {138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}
 	EndProjectSection
 EndProject
 Global
@@ -44,6 +50,14 @@ Global
 		{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
 		{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
 		{138DB8F3-AE50-3C98-AF15-DA0C1A9CE91D}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.Debug|x64.ActiveCfg = Debug|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.Debug|x64.Build.0 = Debug|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.Release|x64.ActiveCfg = Release|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.Release|x64.Build.0 = Release|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{2AFC7EB4-AF02-3160-80CE-D1C85B08F189}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {EA6C1810-EA58-3BE8-B32D-60E4AD7FF6CA}
