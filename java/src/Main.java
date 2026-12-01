@@ -19,8 +19,8 @@ import vista.VentanaPrincipal;
 public class Main {
 
     public static void main(String[] args) {
-        String rutaProlog = obtenerArgumento(args, "--prolog", "resultado.json");
-        String rutaCatalogo = obtenerArgumento(args, "--catalogo", "catalogoExp.json");
+        String rutaProlog = obtenerArgumento(args, "--prolog", "Output/resultado.json");
+         String rutaCatalogo = obtenerArgumento(args, "--catalogo", "Output/catalogoExp.json");
 
         SwingUtilities.invokeLater(() -> {
             List<Combinacion> combinaciones;

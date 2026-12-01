@@ -32,7 +32,7 @@ public class AdaptadorCatalogoC implements FuenteDatos {
         Map<String, Grupo> gruposPorClave = new HashMap<>();
         Path path = Path.of(rutaArchivo);
         if (!Files.exists(path)) {
-            return gruposPorClave;
+            throw new IOException("No se encontró el catálogo de C: " + rutaArchivo);
         }
 
         String contenido = Files.readString(path, StandardCharsets.UTF_8).trim();
