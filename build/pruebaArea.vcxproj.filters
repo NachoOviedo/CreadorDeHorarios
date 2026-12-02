@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\tests\pruebaArea.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\area.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\esteb\OneDrive\Escritorio\CreadorDeHorarios\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BD3148E0-C97F-3B11-AC86-71125177DB19}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
