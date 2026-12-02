@@ -182,7 +182,7 @@ public class AdaptadorSalidaProlog implements FuenteDatos<List<Combinacion>> {
                 bloquesPorGrupo
                         .computeIfAbsent(clave, k -> new ArrayList<>())
                         .add(new Bloque(dia, inicio, fin));
-                gruposOrdenados.putIfAbsent(
+                gruposOrdenados.put(
                         clave,
                         new Grupo(
                                 new Curso(codigo, "Curso " + codigo, 4),
